@@ -2550,6 +2550,20 @@
   "flags": {}
  },
  {
+  "file": "test_williams_lw.py",
+  "class": "TEST",
+  "reason": "unit test of a run/ tool (root-level research tests, CI)",
+  "read_status": "TESTED",
+  "traced": null,
+  "legacy": false,
+  "lines": 120,
+  "doc": "Tests for the Larry Williams DEV round (ADR 0117). Needs numpy and pandas.",
+  "adr": [
+   "117"
+  ],
+  "flags": {}
+ },
+ {
   "file": "test_winloss_combo.py",
   "class": "TEST",
   "reason": "unit test of a run/ tool (root-level research tests, CI)",
@@ -2654,6 +2668,22 @@
   "flags": {
    "neg_shift": 1
   }
+ },
+ {
+  "file": "williams_lw_dev.py",
+  "class": "NOT_SURVEYED",
+  "reason": "no rule — new file",
+  "read_status": "TESTED",
+  "traced": null,
+  "legacy": false,
+  "lines": 412,
+  "doc": "Larry Williams day-trade rules on 15m bars, DEV only (ADR 0117).",
+  "adr": [
+   "045",
+   "116",
+   "117"
+  ],
+  "flags": {}
  },
  {
   "file": "winloss_catalog.py",

@@ -1,6 +1,6 @@
 # 소스 감사 표 2026-11-10 (ADR 0070)
 
-- 대상: 188개 파일 (INVENTORIED였던 run/*.py 112개 + 핵심 모듈 12개)
+- 대상: 190개 파일 (INVENTORIED였던 run/*.py 112개 + 핵심 모듈 12개)
 - 검토자: 읽기 전용 독립 검토 에이전트. 각 행은 검토자의 주장이다.
   `spot_checked`가 참인 행만 작성자가 직접 다시 읽어 확인했다.
 - 모든 행에서 lines_read = lines_total(파일 전체를 읽음).
@@ -12,8 +12,8 @@
 | 수준 | 개수 |
 |---|---|
 | FULL_SOURCE_REVIEW | 34 |
-| LOGIC_TRACED | 85 |
-| TESTED | 69 |
+| LOGIC_TRACED | 86 |
+| TESTED | 70 |
 | INVENTORIED | 0 |
 | NOT_REVIEWED | 0 |
 | BLOCKED | 0 |
@@ -22,9 +22,9 @@
 
 | 항목 | NONE_FOUND | POSSIBLE | CONFIRMED | UNKNOWN |
 |---|---|---|---|---|
-| leakage_risk | 162 | 21 | 5 | 0 |
-| cost_risk | 127 | 55 | 6 | 0 |
-| backtest_error_risk | 102 | 68 | 18 | 0 |
+| leakage_risk | 164 | 21 | 5 | 0 |
+| cost_risk | 129 | 55 | 6 | 0 |
+| backtest_error_risk | 104 | 68 | 18 | 0 |
 
 ## CONFIRMED 발견(전부)
 
@@ -397,3 +397,5 @@
 | `valentini_of_dev.py` | LOGIC_TRACED | 579 | NONE_FOUND | NONE_FOUND | NONE_FOUND |  |  |
 | `aggtrades_minute_build.py` | LOGIC_TRACED | 254 | NONE_FOUND | NONE_FOUND | NONE_FOUND |  |  |
 | `test_valentini_of_dev.py` | TESTED | 108 | NONE_FOUND | NONE_FOUND | NONE_FOUND |  |  |
+| `williams_lw_dev.py` | LOGIC_TRACED | 412 | NONE_FOUND | NONE_FOUND | NONE_FOUND |  |  |
+| `test_williams_lw.py` | TESTED | 120 | NONE_FOUND | NONE_FOUND | NONE_FOUND |  |  |

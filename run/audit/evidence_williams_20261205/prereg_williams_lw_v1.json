@@ -1,0 +1,53 @@
+{
+ "schema": "williams_lw_prereg_v1",
+ "status": "DRAFT_FOR_DEV_ONLY (never activates a forward window, never opens validation, locked, paper, IW0 or IW1 data)",
+ "written": "see git commit time (authoritative)",
+ "written_before_any_result": true,
+ "data_state_when_written": "The ADR 0045 15m archive (15 alts, klines with high/low, funding with declared interval) is unpacked; no Williams signal, trade or P&L has been computed.",
+ "requested_by": "동동, 2026-12-05 05:43 UTC '래리 윌리엄스'. Coordinator reading: same way as ADR 0113/0114, take Larry Williams' main techniques from the literature, fix them faithfully before results, DEV only.",
+ "previous_exclusions_and_why_tested_now": {
+  "research/r3_famous_scan.md X7": "excluded as breakout family (exclusion 8) and standard indicator (15) in a scan of famous ideas; never run",
+  "prereg_traders_r15d_v1.json": "excluded as 'older generation, largely discretionary' because that request asked for recent traders",
+  "now": "the user asked for Williams by name; his mechanical day-trade rules are fully codable on 15m bars, so they get their own prereg"
+ },
+ "sources": {
+  "book": "L. Williams, Long-Term Secrets to Short-Term Trading (Wiley 1999; 2nd ed. 2011): ch. 4 volatility breakouts (open + share of prior range; greatest swing value), ch. 7 patterns (Oops, smash day), ch. 10 month-end trading, 'bailout' exit = first profitable opening, money stops. Wiley excerpt https://catalogimages.wiley.com/images/db/pdf/0471297224.pdf has only ch. 1 and the table of contents, so the numbers below come from secondary write-ups:",
+  "volatility_breakout": "open +/- k x previous day's range, fill at the trigger, bailout = first bar that opens in profit (tradingview.com script ZHInQrDP 'Larry Williams Volatility Breakout', k default 0.5)",
+  "gsv": "buy GSV = average over 4 days of (high - open) on down days, buy at open + 180% GSV when close < close 5 days ago; sell side mirrored with close > close 6 days ago; bailout at first profitable opening; money stop (tradingview.com chart 0uyx2uHR 'Greatest Swing Value GSV system Backtest T Bonds', citing the book)",
+  "smash_day": "close below the prior day's low, buy next day above the smash-day high; mirror for sells (roguequant.substack.com 'I Backtested Larry Williams' Trading Strategy Across 15 Markets'; roboforex blog 'catch your smash day with larry williams')",
+  "month_end": "book ch. 10: buy stock indexes around the turn of the month, hold into the first days of the new month"
+ },
+ "excluded_with_reason": {
+  "Oops!": "needs an opening gap below the prior day's low; a 24/7 market opens a UTC day at the prior close, which is >= the prior low, so the setup cannot occur",
+  "COT commercials index": "no commercial-hedger positions exist for these alts",
+  "Williams %R alone": "he presents it as an overbought/oversold timing tool, not a full system; any entry/exit rule would be ours, not his",
+  "day-of-week and gold/bond filters": "fitted to S&P / T-bond calendars and intermarket links that crypto lacks; same-weekday seasonality already failed (ADR 0113 SE1)",
+  "hidden smash day, specialist trap, other 3-bar patterns": "same reversal family as the smash day; one smash-day trial stands for them to keep N small",
+  "money management (risk % of largest loss)": "position size fixed at 5% of capital per trade as in every 15m round"
+ },
+ "data": "ADR 0045 15m archive, 15 alts (ADA AVAX BCH BNB DOGE LINK LTC NEAR SOL TRX UNI XLM XMR XRP ZEC), open/high/low/close/quote volume; real funding with declared interval. Day = UTC 00:00-24:00 (96 bars). Daily O/H/L/C from the 96 bars; a day with any missing bar gives no signal.",
+ "segments": "fast_short_dev.SEGMENTS (S1 2021-01-01..2023-09-18 decides, entries from 2021-03-01; S2 2024-06-19..2025-10-20 report + S2 > 0.5 condition, entries from 2024-08-19). Never read: 2000..2020, 2023-09-19..2024-06-18, 2025-10-21 on.",
+ "execution_common": {
+  "stop_entry_fill": "first 15m bar of day D whose high >= long level (low <= short level); fill = max(level, bar open) for a long, min(level, bar open) for a short (a gap through the level fills at the open)",
+  "both_sides_same_bar": "if one bar touches both the long and the short level, no trade that day (order unknown)",
+  "protective_stop": "checked on 15m lows/highs from the entry bar itself (conservative: if the entry bar also reaches the stop, it is stopped in that bar); fill = min(stop, bar open) for a long, max(stop, bar open) for a short",
+  "bailout": "exit at the first daily open (00:00 UTC of D+1, D+2, ...) that is above the long fill (below the short fill); otherwise at the open of D+5 (time exit, our choice)",
+  "one_position_per_symbol": "no new entry on a symbol while it is held",
+  "size": "5% of capital per trade, at most 20 open (15 symbols, so never binding)",
+  "cost_and_funding": "fast_short_dev cost rows (measured = decides; volume_scaled, measured_x2, cost0, maker rows reported), taker on both sides; real funding settlements inside the hold",
+  "data_integrity": "ADR 0116: a trade with a missing 15m bar inside its hold, or a funding gap longer than the declared interval inside its hold, is not dropped as zero: its entry..exit days are NaN (unobserved) and counted; > 2% unobserved days -> INVALID_DATA",
+  "one_entry_per_symbol_per_day": "clarification added before any result (second commit): after a trade entered on day D the symbol takes no new entry on day D, even if stopped out the same day",
+  "funding_timing": "a settlement exactly at the exit open is not paid (fast_short_dev convention); settlements strictly after the entry fill are paid"
+ },
+ "trials": {
+  "LW1_VBO_LONG_K05": "long only. Level = O_D + 0.5 x (H_{D-1} - L_{D-1}). Exit at the open of D+1. No stop.",
+  "LW2_VBO_BOTH_K05_BAILOUT": "long level O_D + 0.5 R, short level O_D - 0.5 R, R = H_{D-1} - L_{D-1}. Stop = fill -/+ 1.0 R. Bailout exit (max to the open of D+5).",
+  "LW3_GSV_180": "long only if C_{D-1} < C_{D-6}: level = O_D + 1.8 x mean(H - O over days D-4..D-1 with C < O); short only if C_{D-1} > C_{D-7}: level = O_D - 1.8 x mean(O - L over D-4..D-1 with C > O); no down (up) day in the 4 -> no long (short). Stop = fill -/+ 1.0 x mean(H - L over D-4..D-1). Bailout exit (max to D+5).",
+  "LW4_SMASH_DAY": "smash buy on day S = D-1: C_S < L_{S-1}; buy stop at H_S during day D only; stop at L_S. Smash sell: C_S > H_{S-1}; sell stop at L_S during D; stop at H_S. Bailout exit (max to D+5).",
+  "LW5_MONTH_END_LONG": "long every symbol at the open of the last calendar day of each month, exit at the open of day 4 of the next month. No stop."
+ },
+ "n_trials": 5,
+ "context_id": "ALT15-15m-williams-lw-v1",
+ "decision_rule": "fast_short_dev.flag unchanged (S1 measured SR > expected max SR of N=5, alpha t >= 2, both S1 halves > 0, S2 measured SR > 0.5, S1 volume_scaled SR > 0, >= 300 S1 trades), then research_data_integrity.withhold_flag. DSR at N=5 and cumulative N reported.",
+ "after_result": "Trial count +5 regardless. No k / stop / exit variants in this thread; if nothing passes, report NOT_PROMISING and stop."
+}

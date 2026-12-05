@@ -8,7 +8,7 @@ A status is a claim about the file at `reviewed_sha256` only. `CHANGED_SINCE_REV
 |---|---|
 | FULL_SOURCE_REVIEW | 43 |
 | LOGIC_TRACED | 73 |
-| TESTED | 69 |
+| TESTED | 71 |
 | PARTIALLY_REVIEWED | 25 |
 | NOT_REVIEWED | 147 |
 | CHANGED_SINCE_REVIEW | 7 |
@@ -24,11 +24,11 @@ A status is a claim about the file at `reviewed_sha256` only. `CHANGED_SINCE_REV
 | source | LOGIC_TRACED | 73 |
 | source | NOT_REVIEWED | 76 |
 | source | PARTIALLY_REVIEWED | 22 |
-| source | TESTED | 16 |
+| source | TESTED | 17 |
 | test | FULL_SOURCE_REVIEW | 9 |
 | test | NOT_REVIEWED | 65 |
 | test | PARTIALLY_REVIEWED | 2 |
-| test | TESTED | 53 |
+| test | TESTED | 54 |
 | workflow | NOT_REVIEWED | 2 |
 | workflow | PARTIALLY_REVIEWED | 1 |
 
@@ -356,6 +356,7 @@ A status is a claim about the file at `reviewed_sha256` only. `CHANGED_SINCE_REV
 | `run/test_valentini_of_dev.py` | test | TESTED |  | 0 | SOURCE_AUDIT_20261110 | reviewed at commit HEAD (ADR 0114 branch) |
 | `run/test_valentini_vp_r15c.py` | test | TESTED |  | 0 | SOURCE_AUDIT_20261110 | reviewed at commit HEAD (ADR 0113 branch) |
 | `run/test_wide_universe.py` | test | TESTED |  | 0 | SOURCE_AUDIT_20261110 | reviewed at commit 91f2024 |
+| `run/test_williams_lw.py` | test | TESTED |  | 0 | thread author | test file, runs green on 3.x |
 | `run/test_winloss_combo.py` | test | TESTED |  | 0 | SOURCE_AUDIT_20261110 | reviewed at commit HEAD (ADR 0092 branch) |
 | `run/test_zero_fill_scan.py` | test | FULL_SOURCE_REVIEW |  | 0 | ADR 0116 thread author | written in full and read by the author in ADR 0116 |
 | `run/traders_r15d_dev.py` | source | LOGIC_TRACED |  | 1 | SOURCE_AUDIT_20261110 | reviewed at commit HEAD (ADR 0113 branch) |
@@ -363,6 +364,7 @@ A status is a claim about the file at `reviewed_sha256` only. `CHANGED_SINCE_REV
 | `run/valentini_of_dev.py` | source | LOGIC_TRACED |  | 1 | SOURCE_AUDIT_20261110 | reviewed at commit HEAD (ADR 0114 branch) |
 | `run/valentini_vp_r15c_dev.py` | source | LOGIC_TRACED |  | 1 | SOURCE_AUDIT_20261110 | reviewed at commit HEAD (ADR 0113 branch) |
 | `run/wide_universe_dev.py` | source | PARTIALLY_REVIEWED |  | 1 | ADR 0116 thread author | run_segment funding / volume / return path (ADR 0116); effective_names zero fill is a legacy line |
+| `run/williams_lw_dev.py` | source | TESTED |  | 1 | thread author | every line written and read by the author; trade paths exercised by test_williams_lw |
 | `run/winloss_catalog.py` | source | TESTED |  | 1 | SOURCE_AUDIT_20261110 | reviewed at commit HEAD (ADR 0092 branch) |
 | `run/winloss_combo_dev.py` | source | LOGIC_TRACED |  | 1 | SOURCE_AUDIT_20261110 | reviewed at commit HEAD (ADR 0092 branch) |
 | `run/x10_calendar_diag.py` | source | LOGIC_TRACED |  | 0 | SOURCE_AUDIT_20261110 | reviewed at commit 91f2024 |

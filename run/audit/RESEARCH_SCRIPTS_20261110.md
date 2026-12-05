@@ -12,10 +12,10 @@ Read status: INVENTORIED = header, imports, paths and risk patterns scanned (not
 | DUPLICATE_RESEARCH | superseded by a later tool for the same hypothesis | 1 |
 | RETIRED_OR_ON_HOLD | retired v1 execution path (LEGACY_SCRIPTS.md) or on hold | 43 |
 | NEEDS_MORE_DATA | hypothesis needs a dataset the repository does not have | 21 |
-| TEST | test file of a run/ tool | 58 |
-| NOT_SURVEYED | not surveyed | 35 |
+| TEST | test file of a run/ tool | 59 |
+| NOT_SURVEYED | not surveyed | 36 |
 
-Read status: FULL_SOURCE_REVIEW 33, INVENTORIED 3, LOGIC_TRACED 60, TESTED 110
+Read status: FULL_SOURCE_REVIEW 33, INVENTORIED 3, LOGIC_TRACED 60, TESTED 112
 
 | file | lines | class | read status | reason | flags |
 |---|---|---|---|---|---|
@@ -191,6 +191,7 @@ Read status: FULL_SOURCE_REVIEW 33, INVENTORIED 3, LOGIC_TRACED 60, TESTED 110
 | `test_valentini_of_dev.py` | 108 | TEST | TESTED | unit test of a run/ tool (root-level research tests, CI) |  |
 | `test_valentini_vp_r15c.py` | 69 | TEST | TESTED | unit test of a run/ tool (root-level research tests, CI) |  |
 | `test_wide_universe.py` | 152 | TEST | TESTED | unit test of a run/ tool (root-level research tests, CI) |  |
+| `test_williams_lw.py` | 120 | TEST | TESTED | unit test of a run/ tool (root-level research tests, CI) |  |
 | `test_winloss_combo.py` | 79 | TEST | TESTED | unit test of a run/ tool (root-level research tests, CI) |  |
 | `test_zero_fill_scan.py` | 41 | TEST | INVENTORIED | unit test of a run/ tool (root-level research tests, CI) |  |
 | `traders_r15d_dev.py` | 160 | NOT_SURVEYED | TESTED | no rule — new file |  |
@@ -198,6 +199,7 @@ Read status: FULL_SOURCE_REVIEW 33, INVENTORIED 3, LOGIC_TRACED 60, TESTED 110
 | `valentini_of_dev.py` | 579 | NOT_SURVEYED | TESTED | no rule — new file |  |
 | `valentini_vp_r15c_dev.py` | 211 | NOT_SURVEYED | TESTED | no rule — new file |  |
 | `wide_universe_dev.py` | 391 | KEPT_INDEPENDENT | TESTED | wide-universe panel with effective independent names (ADR 0047); variant of broad_universe_dev — traced: shift(-1) realised return, as above | neg_shift=1 |
+| `williams_lw_dev.py` | 412 | NOT_SURVEYED | TESTED | no rule — new file |  |
 | `winloss_catalog.py` | 318 | NOT_SURVEYED | TESTED | no rule — new file |  |
 | `winloss_combo_dev.py` | 403 | NOT_SURVEYED | TESTED | no rule — new file | neg_shift=1 |
 | `x10_calendar_diag.py` | 283 | INTEGRATED_CORE | LOGIC_TRACED | calendar = legacy family tod and features hour_utc / dow_utc (v2); script itself retired (v1 paths, LEGACY_SCRIPTS.md) | v1_path=2 |

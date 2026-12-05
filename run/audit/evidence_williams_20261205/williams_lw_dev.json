@@ -1,0 +1,1448 @@
+{
+ "version": "williams-lw-dev-v1",
+ "prereg_sha256": "e37ac9a6c0ac9e6c24e73b7df68cd933626a26b5b5958333d67ff30f297ba333",
+ "script_sha256": "76fdfb85a7e1faa7a91ecd08e2e936d7bae39bdd6b90a0627dfa295e92ce6db8",
+ "engine_sha256": "bce5d3cedcdf8b316aba0700f1acf0c901c940cca96fbc0d7aa1a7aa5bef1e58",
+ "configs": {
+  "LW1_VBO_LONG_K05": {
+   "S1": {
+    "measured": {
+     "n_days": 922,
+     "n_days_unobserved": 10,
+     "unobserved_share": 0.01072961373390558,
+     "sr_ann": -0.9695335357425487,
+     "ann_return_pct": -22.143925640488167,
+     "max_dd_pct": 87.29734514144585,
+     "t": -1.5409262872762746,
+     "beta": -0.009405869230764986,
+     "corr_mkt": -0.03491438237452701,
+     "alpha_bp_day": -6.0038060296618125,
+     "alpha_t": -1.5258492682456861
+    },
+    "measured_x2": {
+     "n_days": 922,
+     "n_days_unobserved": 10,
+     "unobserved_share": 0.01072961373390558,
+     "sr_ann": -2.2730954078070416,
+     "ann_return_pct": -51.65157796723234,
+     "max_dd_pct": 149.53959547717312,
+     "t": -3.6127398777332838,
+     "beta": -0.013033613182724927,
+     "corr_mkt": -0.04862908572850265,
+     "alpha_bp_day": -14.063787069606185,
+     "alpha_t": -3.5946975959983796
+    },
+    "volume_scaled": {
+     "n_days": 922,
+     "n_days_unobserved": 10,
+     "unobserved_share": 0.01072961373390558,
+     "sr_ann": -0.925696250908994,
+     "ann_return_pct": -21.151111528977786,
+     "max_dd_pct": 84.85593528318273,
+     "t": -1.4712535817198789,
+     "beta": -0.009214890309938805,
+     "corr_mkt": -0.03419185677277617,
+     "alpha_bp_day": -5.733081795137859,
+     "alpha_t": -1.4564291143148365
+    },
+    "assumed_public_v1": {
+     "n_days": 922,
+     "n_days_unobserved": 10,
+     "unobserved_share": 0.01072961373390558,
+     "sr_ann": -8.838444189757213,
+     "ann_return_pct": -203.742936255977,
+     "max_dd_pct": 515.650514002129,
+     "t": -14.047364519671092,
+     "beta": -0.02761476557420381,
+     "corr_mkt": -0.10156213691832186,
+     "alpha_bp_day": -55.634953069294774,
+     "alpha_t": -14.073572636502295
+    },
+    "cost0": {
+     "n_days": 922,
+     "n_days_unobserved": 10,
+     "unobserved_share": 0.01072961373390558,
+     "sr_ann": 0.32038395103462874,
+     "ann_return_pct": 7.363726686256007,
+     "max_dd_pct": 41.315386127502016,
+     "t": 0.5092016252873474,
+     "beta": -0.005778125278805046,
+     "corr_mkt": -0.021313621645644917,
+     "alpha_bp_day": 2.0561750102825607,
+     "alpha_t": 0.5190912729607446
+    },
+    "maker_both": {
+     "n_days": 922,
+     "n_days_unobserved": 10,
+     "unobserved_share": 0.01072961373390558,
+     "sr_ann": 0.1315883600177996,
+     "ann_return_pct": 3.021335146125857,
+     "max_dd_pct": 45.50145608688504,
+     "t": 0.20913971056783023,
+     "beta": -0.006322275374222381,
+     "corr_mkt": -0.02334474776718345,
+     "alpha_bp_day": 0.8701247111942241,
+     "alpha_t": 0.21990258751853362
+    },
+    "maker_entry_taker_exit": {
+     "n_days": 922,
+     "n_days_unobserved": 10,
+     "unobserved_share": 0.01072961373390558,
+     "sr_ann": -0.42421531458116607,
+     "ann_return_pct": -9.691060922081425,
+     "max_dd_pct": 61.532404678165356,
+     "t": -0.6742258061271161,
+     "beta": -0.0059850984837313765,
+     "corr_mkt": -0.02221178833812123,
+     "alpha_bp_day": -2.6149827404970316,
+     "alpha_t": -0.6642061579173543
+    },
+    "halves_sr_ann": [
+     -0.5018337318169146,
+     -1.57374648060324
+    ],
+    "trades": {
+     "n": 5519,
+     "n_long": 5519,
+     "n_short": 0,
+     "mean_gross_bp": 6.630233157608058,
+     "mean_cost_bp": 27.17862791956926,
+     "mean_net_bp": -20.548394761961205,
+     "hit_rate": 0.4247146222141692,
+     "sd_net_bp": 473.26087741888585,
+     "t_trade_naive": -3.2255775887658964,
+     "breakeven_cost_multiple": 0.24395025301605205,
+     "breakeven_per_side_bp": 3.315116578804029,
+     "mean_net_bp_by_row": {
+      "measured": -20.548394761961205,
+      "measured_x2": -47.72702268153046,
+      "volume_scaled": -19.62881375478355,
+      "assumed_public_v1": -187.673270274843,
+      "cost0": 6.630233157608058,
+      "maker_both": 2.63023315760806,
+      "maker_entry_taker_exit": -9.085144586722725
+     }
+    },
+    "exit_mix": {
+     "next_open": 5519
+    },
+    "counts": {
+     "participation_over_max": 384,
+     "invalid_trades": 18,
+     "unknown_signal_days": 49,
+     "both_sides_same_bar": 0
+    },
+    "data_status": {
+     "status": "COMPLETE_WITH_EXCLUSIONS",
+     "days_total": 932,
+     "days_invalid": 10,
+     "days_valid": 922,
+     "invalid_share": 0.01072961373390558,
+     "estimated_volume_share": null,
+     "policy": "research-data-integrity-v1",
+     "note": "statistics use the valid days only; they are not full-period results when days_invalid > 0"
+    }
+   },
+   "S2": {
+    "measured": {
+     "n_days": 427,
+     "n_days_unobserved": 1,
+     "unobserved_share": 0.002336448598130841,
+     "sr_ann": -0.22030367940244075,
+     "ann_return_pct": -5.131209392667797,
+     "max_dd_pct": 32.40577106273944,
+     "t": -0.23828091321289913,
+     "beta": -0.00796067772392821,
+     "corr_mkt": -0.023682620639650136,
+     "alpha_bp_day": -1.199109398476076,
+     "alpha_t": -0.20330263824607625
+    },
+    "measured_x2": {
+     "n_days": 427,
+     "n_days_unobserved": 1,
+     "unobserved_share": 0.002336448598130841,
+     "sr_ann": -1.6272522706212282,
+     "ann_return_pct": -37.634645699017895,
+     "max_dd_pct": 60.20500639032117,
+     "t": -1.760039406164789,
+     "beta": -0.013999228954236921,
+     "corr_mkt": -0.041941974657977284,
+     "alpha_bp_day": -9.947367640428862,
+     "alpha_t": -1.6994872850319158
+    },
+    "volume_scaled": {
+     "n_days": 427,
+     "n_days_unobserved": 1,
+     "unobserved_share": 0.002336448598130841,
+     "sr_ann": -0.28289080462186317,
+     "ann_return_pct": -6.589485957720435,
+     "max_dd_pct": 33.29020233851291,
+     "t": -0.3059752767074419,
+     "beta": -0.007980633159548032,
+     "corr_mkt": -0.0237400891321974,
+     "alpha_bp_day": -1.5981190756235135,
+     "alpha_t": -0.2709313220112163
+    },
+    "assumed_public_v1": {
+     "n_days": 427,
+     "n_days_unobserved": 1,
+     "unobserved_share": 0.002336448598130841,
+     "sr_ann": -10.091891272446645,
+     "ann_return_pct": -239.6425648882667,
+     "max_dd_pct": 280.3489731706573,
+     "t": -10.915410377922319,
+     "beta": -0.041881991563818624,
+     "corr_mkt": -0.12221193810316516,
+     "alpha_bp_day": -64.5680187081778,
+     "alpha_t": -10.81568814071379
+    },
+    "cost0": {
+     "n_days": 427,
+     "n_days_unobserved": 1,
+     "unobserved_share": 0.002336448598130841,
+     "sr_ann": 1.1654459718545658,
+     "ann_return_pct": 27.372226913682308,
+     "max_dd_pct": 17.930419085432597,
+     "t": 1.2605487626309884,
+     "beta": -0.0019221264936194922,
+     "corr_mkt": -0.005670765403632508,
+     "alpha_bp_day": 7.549148843476707,
+     "alpha_t": 1.2689583113085612
+    },
+    "maker_both": {
+     "n_days": 427,
+     "n_days_unobserved": 1,
+     "unobserved_share": 0.002336448598130841,
+     "sr_ann": 0.9667526987250378,
+     "ann_return_pct": 22.67509576614132,
+     "max_dd_pct": 18.946419085432588,
+     "t": 1.0456417093353576,
+     "beta": -0.0028188673696548003,
+     "corr_mkt": -0.008327576065421883,
+     "alpha_bp_day": 6.28554774442705,
+     "alpha_t": 1.0579979394214298
+    },
+    "maker_entry_taker_exit": {
+     "n_days": 427,
+     "n_days_unobserved": 1,
+     "unobserved_share": 0.002336448598130841,
+     "sr_ann": 0.3673505239179642,
+     "ann_return_pct": 8.561545913337211,
+     "max_dd_pct": 21.93740497014818,
+     "t": 0.39732708298761016,
+     "beta": -0.003223513219280774,
+     "corr_mkt": -0.009583753433150394,
+     "alpha_bp_day": 2.429328508680503,
+     "alpha_t": 0.4115238742507907
+    },
+    "halves_sr_ann": [
+     0.5131207768560893,
+     -1.0227027781610019
+    ],
+    "trades": {
+     "n": 2755,
+     "n_long": 2755,
+     "n_short": 0,
+     "mean_gross_bp": 23.472829264788338,
+     "mean_cost_bp": 27.679373738499052,
+     "mean_net_bp": -4.206544473710721,
+     "hit_rate": 0.4341197822141561,
+     "sd_net_bp": 480.4137181394409,
+     "t_trade_naive": -0.4595903342132924,
+     "breakeven_cost_multiple": 0.8480260242355172,
+     "breakeven_per_side_bp": 11.736414632394169,
+     "mean_net_bp_by_row": {
+      "measured": -4.206544473710721,
+      "measured_x2": -31.88591821220978,
+      "volume_scaled": -5.439435506126237,
+      "assumed_public_v1": -203.911236841208,
+      "cost0": 23.472829264788338,
+      "maker_both": 19.47282926478834,
+      "maker_entry_taker_exit": 7.422238094798121
+     }
+    },
+    "exit_mix": {
+     "next_open": 2755
+    },
+    "counts": {
+     "participation_over_max": 365,
+     "invalid_trades": 13,
+     "unknown_signal_days": 0,
+     "both_sides_same_bar": 0
+    },
+    "data_status": {
+     "status": "COMPLETE_WITH_EXCLUSIONS",
+     "days_total": 428,
+     "days_invalid": 1,
+     "days_valid": 427,
+     "invalid_share": 0.002336448598130841,
+     "estimated_volume_share": null,
+     "policy": "research-data-integrity-v1",
+     "note": "statistics use the valid days only; they are not full-period results when days_invalid > 0"
+    }
+   },
+   "flag": "NOT_PROMISING",
+   "dsr_N5": 0.00019530500072550971,
+   "dsr_cumulative": 1.1102230246251565e-16
+  },
+  "LW2_VBO_BOTH_K05_BAILOUT": {
+   "S1": {
+    "measured": {
+     "n_days": 910,
+     "n_days_unobserved": 22,
+     "unobserved_share": 0.023605150214592276,
+     "sr_ann": -1.6130005396377132,
+     "ann_return_pct": -59.66582889459271,
+     "max_dd_pct": 152.01846130717072,
+     "t": -2.5468817217606845,
+     "beta": 0.057577359013131095,
+     "corr_mkt": 0.1327013293932852,
+     "alpha_bp_day": -16.753920728912316,
+     "alpha_t": -2.633603395792981
+    },
+    "measured_x2": {
+     "n_days": 910,
+     "n_days_unobserved": 22,
+     "unobserved_share": 0.023605150214592276,
+     "sr_ann": -2.6703029437875387,
+     "ann_return_pct": -98.95400143841196,
+     "max_dd_pct": 249.38297390243784,
+     "t": -4.2163319800399774,
+     "beta": 0.05907510205309401,
+     "corr_mkt": 0.1359084167327691,
+     "alpha_bp_day": -27.52839386697084,
+     "alpha_t": -4.321391660428924
+    },
+    "volume_scaled": {
+     "n_days": 910,
+     "n_days_unobserved": 22,
+     "unobserved_share": 0.023605150214592276,
+     "sr_ann": -1.5695357205072884,
+     "ann_return_pct": -58.05589673691698,
+     "max_dd_pct": 147.9912363712859,
+     "t": -2.47825201540747,
+     "beta": 0.05744091715847854,
+     "corr_mkt": 0.13239175244531526,
+     "alpha_bp_day": -16.311878671658157,
+     "alpha_t": -2.564104923943859
+    },
+    "assumed_public_v1": {
+     "n_days": 910,
+     "n_days_unobserved": 22,
+     "unobserved_share": 0.023605150214592276,
+     "sr_ann": -7.496170150410274,
+     "ann_return_pct": -283.26087536729204,
+     "max_dd_pct": 707.3378993921101,
+     "t": -11.836238283947557,
+     "beta": 0.06406405600594353,
+     "corr_mkt": 0.14453797725427178,
+     "alpha_bp_day": -78.05870374185989,
+     "alpha_t": -12.031667880085793
+    },
+    "cost0": {
+     "n_days": 910,
+     "n_days_unobserved": 22,
+     "unobserved_share": 0.023605150214592276,
+     "sr_ann": -0.5516112533055647,
+     "ann_return_pct": -20.37765635077347,
+     "max_dd_pct": 68.11625322559617,
+     "t": -0.8709783933965638,
+     "beta": 0.05607961597316812,
+     "corr_mkt": 0.12941917088419025,
+     "alpha_bp_day": -5.979447590853794,
+     "alpha_t": -0.9407515624632116
+    },
+    "maker_both": {
+     "n_days": 910,
+     "n_days_unobserved": 22,
+     "unobserved_share": 0.023605150214592276,
+     "sr_ann": -0.7092352806529766,
+     "ann_return_pct": -26.20482118593832,
+     "max_dd_pct": 79.45825322559621,
+     "t": -1.1198622246763703,
+     "beta": 0.05630684824974091,
+     "corr_mkt": 0.12992270320672847,
+     "alpha_bp_day": -7.5775378225100765,
+     "alpha_t": -1.1920681544597904
+    },
+    "maker_entry_taker_exit": {
+     "n_days": 910,
+     "n_days_unobserved": 22,
+     "unobserved_share": 0.023605150214592276,
+     "sr_ann": -1.1677679119893083,
+     "ann_return_pct": -43.05529984549275,
+     "max_dd_pct": 114.34492734123867,
+     "t": -1.8438721359462282,
+     "beta": 0.05664310099154782,
+     "corr_mkt": 0.13097597480199696,
+     "alpha_bp_day": -12.196484895928448,
+     "alpha_t": -1.9230436795898571
+    },
+    "halves_sr_ann": [
+     -1.3725697150631573,
+     -2.1033797841042223
+    ],
+    "trades": {
+     "n": 7363,
+     "n_long": 3563,
+     "n_short": 3800,
+     "mean_gross_bp": -17.054203966303042,
+     "mean_cost_bp": 26.96669891345225,
+     "mean_net_bp": -44.0209028797553,
+     "hit_rate": 0.5789759608855086,
+     "sd_net_bp": 631.5381206426414,
+     "t_trade_naive": -5.98117866699795,
+     "breakeven_cost_multiple": -0.6324171905889308,
+     "breakeven_per_side_bp": -8.527101983151521,
+     "mean_net_bp_by_row": {
+      "measured": -44.0209028797553,
+      "measured_x2": -70.98760179320755,
+      "volume_scaled": -42.911250839464174,
+      "assumed_public_v1": -197.3571296521852,
+      "cost0": -17.054203966303042,
+      "maker_both": -21.054203966303042,
+      "maker_entry_taker_exit": -32.62365152387462
+     }
+    },
+    "exit_mix": {
+     "bailout": 4657,
+     "time": 267,
+     "stop": 2439
+    },
+    "counts": {
+     "participation_over_max": 420,
+     "invalid_trades": 23,
+     "unknown_signal_days": 27,
+     "both_sides_same_bar": 0
+    },
+    "data_status": {
+     "status": "INVALID_DATA",
+     "days_total": 932,
+     "days_invalid": 22,
+     "days_valid": 910,
+     "invalid_share": 0.023605150214592276,
+     "estimated_volume_share": null,
+     "policy": "research-data-integrity-v1",
+     "note": "statistics use the valid days only; they are not full-period results when days_invalid > 0"
+    }
+   },
+   "S2": {
+    "measured": {
+     "n_days": 423,
+     "n_days_unobserved": 5,
+     "unobserved_share": 0.011682242990654205,
+     "sr_ann": -1.2089210314209522,
+     "ann_return_pct": -36.6356198663351,
+     "max_dd_pct": 57.12308319294068,
+     "t": -1.3014326094358883,
+     "beta": -0.003719342946053226,
+     "corr_mkt": -0.00851812946441354,
+     "alpha_bp_day": -9.937447491643118,
+     "alpha_t": -1.2885509877351031
+    },
+    "measured_x2": {
+     "n_days": 423,
+     "n_days_unobserved": 5,
+     "unobserved_share": 0.011682242990654205,
+     "sr_ann": -2.5526263458976417,
+     "ann_return_pct": -77.36022555960635,
+     "max_dd_pct": 101.34754439921845,
+     "t": -2.747963746111389,
+     "beta": -0.0025330991519416776,
+     "corr_mkt": -0.005801032949941783,
+     "alpha_bp_day": -21.12667468902504,
+     "alpha_t": -2.739205332725702
+    },
+    "volume_scaled": {
+     "n_days": 423,
+     "n_days_unobserved": 5,
+     "unobserved_share": 0.011682242990654205,
+     "sr_ann": -1.2461079050725126,
+     "ann_return_pct": -37.765757272173246,
+     "max_dd_pct": 57.84561220201421,
+     "t": -1.3414651746368,
+     "beta": -0.003926084308838506,
+     "corr_mkt": -0.008990848875546053,
+     "alpha_bp_day": -10.241531828460236,
+     "alpha_t": -1.3278730063047717
+    },
+    "assumed_public_v1": {
+     "n_days": 423,
+     "n_days_unobserved": 5,
+     "unobserved_share": 0.011682242990654205,
+     "sr_ann": -9.72739864755364,
+     "ann_return_pct": -301.57512502860203,
+     "max_dd_pct": 357.42111173691063,
+     "t": -10.471778946577649,
+     "beta": 0.0015491528003160676,
+     "corr_mkt": 0.0034679999066604583,
+     "alpha_bp_day": -82.66485181818221,
+     "alpha_t": -10.477105499368264
+    },
+    "cost0": {
+     "n_days": 423,
+     "n_days_unobserved": 5,
+     "unobserved_share": 0.011682242990654205,
+     "sr_ann": 0.13483504132761612,
+     "ann_return_pct": 4.088985826936193,
+     "max_dd_pct": 30.94380133842482,
+     "t": 0.1451531697418975,
+     "beta": -0.0049055867401647775,
+     "corr_mkt": -0.011226948990515025,
+     "alpha_bp_day": 1.2517797057387998,
+     "alpha_t": 0.16220306692097605
+    },
+    "maker_both": {
+     "n_days": 423,
+     "n_days_unobserved": 5,
+     "unobserved_share": 0.011682242990654205,
+     "sr_ann": -0.0616191578472391,
+     "ann_return_pct": -1.8683664189266833,
+     "max_dd_pct": 33.92280133842481,
+     "t": -0.0663345076345608,
+     "beta": -0.004725941025196774,
+     "corr_mkt": -0.010817468174986184,
+     "alpha_bp_day": -0.38518756051204855,
+     "alpha_t": -0.04991924248092426
+    },
+    "maker_entry_taker_exit": {
+     "n_days": 423,
+     "n_days_unobserved": 5,
+     "unobserved_share": 0.011682242990654205,
+     "sr_ann": -0.6428289106013245,
+     "ann_return_pct": -19.43617258478395,
+     "max_dd_pct": 44.09566698327864,
+     "t": -0.6920208059920858,
+     "beta": -0.004104437782197273,
+     "corr_mkt": -0.009421541235772145,
+     "alpha_bp_day": -5.214946481086976,
+     "alpha_t": -0.6777513658633437
+    },
+    "halves_sr_ann": [
+     -1.3327986193083146,
+     -1.0643092683197852
+    ],
+    "trades": {
+     "n": 3458,
+     "n_long": 1791,
+     "n_short": 1667,
+     "mean_gross_bp": 2.1769484001822654,
+     "mean_cost_bp": 27.344457567757292,
+     "mean_net_bp": -25.167509167575027,
+     "hit_rate": 0.5913823019086177,
+     "sd_net_bp": 566.6953406805154,
+     "t_trade_naive": -2.6115785206659963,
+     "breakeven_cost_multiple": 0.07961205281867334,
+     "breakeven_per_side_bp": 1.0884742000911327,
+     "mean_net_bp_by_row": {
+      "measured": -25.167509167575027,
+      "measured_x2": -52.511966735332315,
+      "volume_scaled": -25.92088680047375,
+      "assumed_public_v1": -203.0816900781096,
+      "cost0": 2.1769484001822654,
+      "maker_both": -1.8230515998177326,
+      "maker_entry_taker_exit": -13.639163223532416
+     }
+    },
+    "exit_mix": {
+     "stop": 1089,
+     "bailout": 2253,
+     "time": 116
+    },
+    "counts": {
+     "participation_over_max": 372,
+     "invalid_trades": 15,
+     "unknown_signal_days": 0,
+     "both_sides_same_bar": 0
+    },
+    "data_status": {
+     "status": "COMPLETE_WITH_EXCLUSIONS",
+     "days_total": 428,
+     "days_invalid": 5,
+     "days_valid": 423,
+     "invalid_share": 0.011682242990654205,
+     "estimated_volume_share": null,
+     "policy": "research-data-integrity-v1",
+     "note": "statistics use the valid days only; they are not full-period results when days_invalid > 0"
+    }
+   },
+   "flag": "INVALID_DATA",
+   "dsr_N5": 1.6820155677055304e-05,
+   "dsr_cumulative": 0.0
+  },
+  "LW3_GSV_180": {
+   "S1": {
+    "measured": {
+     "n_days": 901,
+     "n_days_unobserved": 31,
+     "unobserved_share": 0.033261802575107295,
+     "sr_ann": -1.9063323639250986,
+     "ann_return_pct": -54.66782415464081,
+     "max_dd_pct": 138.02809207049538,
+     "t": -2.995122462634636,
+     "beta": 0.05161859293159533,
+     "corr_mkt": 0.15200644097484645,
+     "alpha_bp_day": -15.340392632102747,
+     "alpha_t": -3.103761951346181
+    },
+    "measured_x2": {
+     "n_days": 901,
+     "n_days_unobserved": 31,
+     "unobserved_share": 0.033261802575107295,
+     "sr_ann": -2.874598278027167,
+     "ann_return_pct": -82.18260166064508,
+     "max_dd_pct": 205.58544225607682,
+     "t": -4.516407545976226,
+     "beta": 0.0517197407843211,
+     "corr_mkt": 0.15277159454486022,
+     "alpha_bp_day": -22.87939896321249,
+     "alpha_t": -4.643856886837257
+    },
+    "volume_scaled": {
+     "n_days": 901,
+     "n_days_unobserved": 31,
+     "unobserved_share": 0.033261802575107295,
+     "sr_ann": -1.86497521821967,
+     "ann_return_pct": -53.49307157264469,
+     "max_dd_pct": 135.17874964672353,
+     "t": -2.930144435488448,
+     "beta": 0.0516129281290252,
+     "corr_mkt": 0.1519578094707085,
+     "alpha_bp_day": -15.018502783019192,
+     "alpha_t": -3.037973493615172
+    },
+    "assumed_public_v1": {
+     "n_days": 901,
+     "n_days_unobserved": 31,
+     "unobserved_share": 0.033261802575107295,
+     "sr_ann": -7.6719323063857985,
+     "ann_return_pct": -217.3887121953474,
+     "max_dd_pct": 536.8880384369273,
+     "t": -12.053709635058842,
+     "beta": 0.05174471843218181,
+     "corr_mkt": 0.15421364312528585,
+     "alpha_bp_day": -59.922344579062695,
+     "alpha_t": -12.274165032062907
+    },
+    "cost0": {
+     "n_days": 901,
+     "n_days_unobserved": 31,
+     "unobserved_share": 0.033261802575107295,
+     "sr_ann": -0.9433911979168625,
+     "ann_return_pct": -27.153046648636586,
+     "max_dd_pct": 78.25030184491986,
+     "t": -1.4822033247732305,
+     "beta": 0.05151744507886956,
+     "corr_mkt": 0.15115292908022426,
+     "alpha_bp_day": -7.801386300993007,
+     "alpha_t": -1.5724347269735748
+    },
+    "maker_both": {
+     "n_days": 901,
+     "n_days_unobserved": 31,
+     "unobserved_share": 0.033261802575107295,
+     "sr_ann": -1.0852556024284359,
+     "ann_return_pct": -31.218684828436803,
+     "max_dd_pct": 83.59598339857946,
+     "t": -1.7050927183761575,
+     "beta": 0.051533570155134024,
+     "corr_mkt": 0.15128527548267937,
+     "alpha_bp_day": -8.915373142898305,
+     "alpha_t": -1.7980155449176713
+    },
+    "maker_entry_taker_exit": {
+     "n_days": 901,
+     "n_days_unobserved": 31,
+     "unobserved_share": 0.033261802575107295,
+     "sr_ann": -1.4972911469510615,
+     "ann_return_pct": -42.98148806399913,
+     "max_dd_pct": 109.93092971924663,
+     "t": -2.3524598502348595,
+     "beta": 0.051938238582928814,
+     "corr_mkt": 0.1527921433507471,
+     "alpha_bp_day": -12.140903998272057,
+     "alpha_t": -2.4542238433762105
+    },
+    "halves_sr_ann": [
+     -2.344900237837552,
+     -1.3710610057256638
+    ],
+    "trades": {
+     "n": 5117,
+     "n_long": 2581,
+     "n_short": 2536,
+     "mean_gross_bp": -24.395666733585237,
+     "mean_cost_bp": 27.07007024419439,
+     "mean_net_bp": -51.46573697777961,
+     "hit_rate": 0.6187219073675982,
+     "sd_net_bp": 633.7223345359777,
+     "t_trade_naive": -5.809341288124119,
+     "breakeven_cost_multiple": -0.901204411865805,
+     "breakeven_per_side_bp": -12.197833366792619,
+     "mean_net_bp_by_row": {
+      "measured": -51.46573697777961,
+      "measured_x2": -78.53580722197401,
+      "volume_scaled": -50.3119926506637,
+      "assumed_public_v1": -211.52756962904564,
+      "cost0": -24.395666733585237,
+      "maker_both": -28.395666733585227,
+      "maker_entry_taker_exit": -39.990094634921746
+     }
+    },
+    "exit_mix": {
+     "bailout": 3463,
+     "time": 152,
+     "stop": 1502
+    },
+    "counts": {
+     "participation_over_max": 324,
+     "invalid_trades": 23,
+     "unknown_signal_days": 108,
+     "both_sides_same_bar": 0
+    },
+    "data_status": {
+     "status": "INVALID_DATA",
+     "days_total": 932,
+     "days_invalid": 31,
+     "days_valid": 901,
+     "invalid_share": 0.033261802575107295,
+     "estimated_volume_share": null,
+     "policy": "research-data-integrity-v1",
+     "note": "statistics use the valid days only; they are not full-period results when days_invalid > 0"
+    }
+   },
+   "S2": {
+    "measured": {
+     "n_days": 424,
+     "n_days_unobserved": 4,
+     "unobserved_share": 0.009345794392523364,
+     "sr_ann": -1.9785286685354726,
+     "ann_return_pct": -46.48154002467607,
+     "max_dd_pct": 59.96636581856583,
+     "t": -2.132449934211244,
+     "beta": -0.008029567690260638,
+     "corr_mkt": -0.02373518011736346,
+     "alpha_bp_day": -12.527837631944912,
+     "alpha_t": -2.0984067843036733
+    },
+    "measured_x2": {
+     "n_days": 424,
+     "n_days_unobserved": 4,
+     "unobserved_share": 0.009345794392523364,
+     "sr_ann": -3.2275371292284465,
+     "ann_return_pct": -75.35062314298617,
+     "max_dd_pct": 91.14695981761977,
+     "t": -3.4786260357713656,
+     "beta": -0.007327499557235931,
+     "corr_mkt": -0.021796096848356185,
+     "alpha_bp_day": -20.45525980375559,
+     "alpha_t": -3.4476402619923214
+    },
+    "volume_scaled": {
+     "n_days": 424,
+     "n_days_unobserved": 4,
+     "unobserved_share": 0.009345794392523364,
+     "sr_ann": -2.0051470834429765,
+     "ann_return_pct": -47.13212925326876,
+     "max_dd_pct": 60.70885605356593,
+     "t": -2.1611391506077555,
+     "beta": -0.007980598816369661,
+     "corr_mkt": -0.023577794798222584,
+     "alpha_bp_day": -12.707342628569778,
+     "alpha_t": -2.127325881354027
+    },
+    "assumed_public_v1": {
+     "n_days": 424,
+     "n_days_unobserved": 4,
+     "unobserved_share": 0.009345794392523364,
+     "sr_ann": -10.344296792641213,
+     "ann_return_pct": -239.70886558228707,
+     "max_dd_pct": 280.87070430935705,
+     "t": -11.149039872774457,
+     "beta": -0.004185419880492607,
+     "corr_mkt": -0.012542798289917566,
+     "alpha_bp_day": -65.56585101453194,
+     "alpha_t": -11.13161311226341
+    },
+    "cost0": {
+     "n_days": 424,
+     "n_days_unobserved": 4,
+     "unobserved_share": 0.009345794392523364,
+     "sr_ann": -0.7443345265328171,
+     "ann_return_pct": -17.612456906365956,
+     "max_dd_pct": 41.659141206784966,
+     "t": -0.8022406434529791,
+     "beta": -0.008731635823285306,
+     "corr_mkt": -0.025626091017896674,
+     "alpha_bp_day": -4.600415460134235,
+     "alpha_t": -0.7650983802134007
+    },
+    "maker_both": {
+     "n_days": 424,
+     "n_days_unobserved": 4,
+     "unobserved_share": 0.009345794392523364,
+     "sr_ann": -0.9232505409516696,
+     "ann_return_pct": -21.822008793158417,
+     "max_dd_pct": 42.926141206784955,
+     "t": -0.9950755764232616,
+     "beta": -0.008627127800087805,
+     "corr_mkt": -0.02534717745141182,
+     "alpha_bp_day": -5.7564093330934645,
+     "alpha_t": -0.9583969677476402
+    },
+    "maker_entry_taker_exit": {
+     "n_days": 424,
+     "n_days_unobserved": 4,
+     "unobserved_share": 0.009345794392523364,
+     "sr_ann": -1.4552477195905547,
+     "ann_return_pct": -34.2597092128478,
+     "max_dd_pct": 49.08856007997146,
+     "t": -1.5684599132945565,
+     "beta": -0.008264996114304096,
+     "corr_mkt": -0.024380041355411507,
+     "alpha_bp_day": -9.173326514513345,
+     "alpha_t": -1.5333403884755
+    },
+    "halves_sr_ann": [
+     -2.9063328082142337,
+     -0.7999762120889925
+    ],
+    "trades": {
+     "n": 2448,
+     "n_long": 1152,
+     "n_short": 1296,
+     "mean_gross_bp": -19.650424499734598,
+     "mean_cost_bp": 27.430752857931477,
+     "mean_net_bp": -47.08117735766607,
+     "hit_rate": 0.6074346405228758,
+     "sd_net_bp": 540.5386028628741,
+     "t_trade_naive": -4.309494260634874,
+     "breakeven_cost_multiple": -0.7163647531479533,
+     "breakeven_per_side_bp": -9.825212249867299,
+     "mean_net_bp_by_row": {
+      "measured": -47.08117735766607,
+      "measured_x2": -74.51193021559756,
+      "volume_scaled": -47.69390690868303,
+      "assumed_public_v1": -230.60995282497532,
+      "cost0": -19.650424499734598,
+      "maker_both": -23.65042449973459,
+      "maker_entry_taker_exit": -35.48198256803589
+     }
+    },
+    "exit_mix": {
+     "bailout": 1639,
+     "stop": 729,
+     "time": 80
+    },
+    "counts": {
+     "participation_over_max": 270,
+     "invalid_trades": 14,
+     "unknown_signal_days": 0,
+     "both_sides_same_bar": 0
+    },
+    "data_status": {
+     "status": "COMPLETE_WITH_EXCLUSIONS",
+     "days_total": 428,
+     "days_invalid": 4,
+     "days_valid": 424,
+     "invalid_share": 0.009345794392523364,
+     "estimated_volume_share": null,
+     "policy": "research-data-integrity-v1",
+     "note": "statistics use the valid days only; they are not full-period results when days_invalid > 0"
+    }
+   },
+   "flag": "INVALID_DATA",
+   "dsr_N5": 1.5672238140584938e-07,
+   "dsr_cumulative": 0.0
+  },
+  "LW4_SMASH_DAY": {
+   "S1": {
+    "measured": {
+     "n_days": 916,
+     "n_days_unobserved": 16,
+     "unobserved_share": 0.017167381974248927,
+     "sr_ann": -0.46068641219073375,
+     "ann_return_pct": -4.368093653905179,
+     "max_dd_pct": 17.59478713931743,
+     "t": -0.7298047869319132,
+     "beta": 0.010774821975244736,
+     "corr_mkt": 0.09661531451264171,
+     "alpha_bp_day": -1.269818251556495,
+     "alpha_t": -0.778010898341542
+    },
+    "measured_x2": {
+     "n_days": 916,
+     "n_days_unobserved": 16,
+     "unobserved_share": 0.017167381974248927,
+     "sr_ann": -1.1324894845258122,
+     "ann_return_pct": -10.738357055421313,
+     "max_dd_pct": 29.563430222321262,
+     "t": -1.7940538836965,
+     "beta": 0.0107818945444369,
+     "corr_mkt": 0.09667492067677488,
+     "alpha_bp_day": -3.0151438655304448,
+     "alpha_t": -1.8473005349716527
+    },
+    "volume_scaled": {
+     "n_days": 916,
+     "n_days_unobserved": 16,
+     "unobserved_share": 0.017167381974248927,
+     "sr_ann": -0.43080015168246977,
+     "ann_return_pct": -4.086486003953737,
+     "max_dd_pct": 16.880684321438554,
+     "t": -0.6824599219537922,
+     "beta": 0.010789155099590319,
+     "corr_mkt": 0.09670204867658008,
+     "alpha_bp_day": -1.1927626852091666,
+     "alpha_t": -0.7304898818602146
+    },
+    "assumed_public_v1": {
+     "n_days": 916,
+     "n_days_unobserved": 16,
+     "unobserved_share": 0.017167381974248927,
+     "sr_ann": -4.208064215373642,
+     "ann_return_pct": -40.96208920358299,
+     "max_dd_pct": 104.19069060166537,
+     "t": -6.666281719689802,
+     "beta": 0.01050882314696697,
+     "corr_mkt": 0.09178606464493913,
+     "alpha_bp_day": -11.293766319052114,
+     "alpha_t": -6.7370593307922535
+    },
+    "cost0": {
+     "n_days": 916,
+     "n_days_unobserved": 16,
+     "unobserved_share": 0.017167381974248927,
+     "sr_ann": 0.21089430916088955,
+     "ann_return_pct": 2.0021697476109557,
+     "max_dd_pct": 12.576799301718209,
+     "t": 0.33409206846455325,
+     "beta": 0.010767749406052563,
+     "corr_mkt": 0.09642981030557021,
+     "alpha_bp_day": 0.47550736241745517,
+     "alpha_t": 0.2909671872911597
+    },
+    "maker_both": {
+     "n_days": 916,
+     "n_days_unobserved": 16,
+     "unobserved_share": 0.017167381974248927,
+     "sr_ann": 0.11149305704347247,
+     "ann_return_pct": 1.0581904899690326,
+     "max_dd_pct": 12.737799301718205,
+     "t": 0.17662376095067234,
+     "beta": 0.010769563456522503,
+     "corr_mkt": 0.09647270942806452,
+     "alpha_bp_day": 0.2168706044659235,
+     "alpha_t": 0.13274228146214817
+    },
+    "maker_entry_taker_exit": {
+     "n_days": 916,
+     "n_days_unobserved": 16,
+     "unobserved_share": 0.017167381974248927,
+     "sr_ann": -0.17782305582405786,
+     "ann_return_pct": -1.6799203915572503,
+     "max_dd_pct": 14.298268274246725,
+     "t": -0.2817016389741667,
+     "beta": 0.010692076927896449,
+     "corr_mkt": 0.09622409806242299,
+     "alpha_bp_day": -0.53277120770989,
+     "alpha_t": -0.3276077989041332
+    },
+    "halves_sr_ann": [
+     -0.9408877496573531,
+     0.26500623959147407
+    ],
+    "trades": {
+     "n": 1201,
+     "n_long": 490,
+     "n_short": 711,
+     "mean_gross_bp": 11.283516336141254,
+     "mean_cost_bp": 26.99081352867458,
+     "mean_net_bp": -15.707297192533314,
+     "hit_rate": 0.6036636136552873,
+     "sd_net_bp": 588.9126147026409,
+     "t_trade_naive": -0.9243194834767832,
+     "breakeven_cost_multiple": 0.41805024973233357,
+     "breakeven_per_side_bp": 5.641758168070627,
+     "mean_net_bp_by_row": {
+      "measured": -15.707297192533314,
+      "measured_x2": -42.6981107212079,
+      "volume_scaled": -14.510689161226882,
+      "assumed_public_v1": -170.61248314098185,
+      "cost0": 11.283516336141254,
+      "maker_both": 7.283516336141259,
+      "maker_entry_taker_exit": -4.312727711695768
+     }
+    },
+    "exit_mix": {
+     "bailout": 799,
+     "stop": 347,
+     "time": 55
+    },
+    "counts": {
+     "participation_over_max": 68,
+     "invalid_trades": 14,
+     "unknown_signal_days": 53,
+     "both_sides_same_bar": 0
+    },
+    "data_status": {
+     "status": "COMPLETE_WITH_EXCLUSIONS",
+     "days_total": 932,
+     "days_invalid": 16,
+     "days_valid": 916,
+     "invalid_share": 0.017167381974248927,
+     "estimated_volume_share": null,
+     "policy": "research-data-integrity-v1",
+     "note": "statistics use the valid days only; they are not full-period results when days_invalid > 0"
+    }
+   },
+   "S2": {
+    "measured": {
+     "n_days": 423,
+     "n_days_unobserved": 5,
+     "unobserved_share": 0.011682242990654205,
+     "sr_ann": -0.6489345268932529,
+     "ann_return_pct": -5.130133944103891,
+     "max_dd_pct": 8.300389434843469,
+     "t": -0.6985936489954696,
+     "beta": -0.00013674264839136276,
+     "corr_mkt": -0.001200493428253455,
+     "alpha_bp_day": -1.4018503341209818,
+     "alpha_t": -0.6967721051097465
+    },
+    "measured_x2": {
+     "n_days": 423,
+     "n_days_unobserved": 5,
+     "unobserved_share": 0.011682242990654205,
+     "sr_ann": -1.526289633079076,
+     "ann_return_pct": -12.061229594221869,
+     "max_dd_pct": 14.68360512499948,
+     "t": -1.6430875535338296,
+     "beta": 0.00020579447740222252,
+     "corr_mkt": 0.0018074350861978117,
+     "alpha_bp_day": -3.3099634296560576,
+     "alpha_t": -1.6458334720545558
+    },
+    "volume_scaled": {
+     "n_days": 423,
+     "n_days_unobserved": 5,
+     "unobserved_share": 0.011682242990654205,
+     "sr_ann": -0.6944554442616646,
+     "ann_return_pct": -5.480511106726837,
+     "max_dd_pct": 8.516013770225975,
+     "t": -0.7475980129985134,
+     "beta": -0.00016845341155805632,
+     "corr_mkt": -0.0014814491815186522,
+     "alpha_bp_day": -1.4969939709850855,
+     "alpha_t": -0.7453503650219352
+    },
+    "assumed_public_v1": {
+     "n_days": 423,
+     "n_days_unobserved": 5,
+     "unobserved_share": 0.011682242990654205,
+     "sr_ann": -6.5603025017016074,
+     "ann_return_pct": -53.337415871839575,
+     "max_dd_pct": 62.389920318343215,
+     "t": -7.062323660167516,
+     "beta": 0.00054427442356585,
+     "corr_mkt": 0.0046461523237628765,
+     "alpha_bp_day": -14.627581630332514,
+     "alpha_t": -7.069451650120497
+    },
+    "cost0": {
+     "n_days": 423,
+     "n_days_unobserved": 5,
+     "unobserved_share": 0.011682242990654205,
+     "sr_ann": 0.2272209166989837,
+     "ann_return_pct": 1.8009617060140846,
+     "max_dd_pct": 5.697515726112192,
+     "t": 0.24460878986479004,
+     "beta": -0.0004792797741849538,
+     "corr_mkt": -0.004196783385121325,
+     "alpha_bp_day": 0.5062627614140917,
+     "alpha_t": 0.2509806578874416
+    },
+    "maker_both": {
+     "n_days": 423,
+     "n_days_unobserved": 5,
+     "unobserved_share": 0.011682242990654205,
+     "sr_ann": 0.10032561741466632,
+     "ann_return_pct": 0.7948387745720046,
+     "max_dd_pct": 5.790515726112192,
+     "t": 0.10800294367595603,
+     "beta": -0.00042530647816893237,
+     "corr_mkt": -0.0037257903765829095,
+     "alpha_bp_day": 0.22916571997441798,
+     "alpha_t": 0.11365854181728045
+    },
+    "maker_entry_taker_exit": {
+     "n_days": 423,
+     "n_days_unobserved": 5,
+     "unobserved_share": 0.011682242990654205,
+     "sr_ann": -0.2779805056299399,
+     "ann_return_pct": -2.1912337518411555,
+     "max_dd_pct": 6.706602526575656,
+     "t": -0.29925270998805975,
+     "beta": -0.0005616650663473427,
+     "corr_mkt": -0.004945231963314726,
+     "alpha_bp_day": -0.5852808230448382,
+     "alpha_t": -0.2917506636795832
+    },
+    "halves_sr_ann": [
+     0.006549011065807913,
+     -1.4529787186119711
+    ],
+    "trades": {
+     "n": 586,
+     "n_long": 261,
+     "n_short": 325,
+     "mean_gross_bp": 10.276925832949406,
+     "mean_cost_bp": 27.56046095242086,
+     "mean_net_bp": -17.283535119471455,
+     "hit_rate": 0.6143344709897611,
+     "sd_net_bp": 501.1562845897261,
+     "t_trade_naive": -0.8348495234447281,
+     "breakeven_cost_multiple": 0.3728865729310924,
+     "breakeven_per_side_bp": 5.138462916474703,
+     "mean_net_bp_by_row": {
+      "measured": -17.283535119471455,
+      "measured_x2": -44.84399607189232,
+      "volume_scaled": -18.656482032256886,
+      "assumed_public_v1": -209.25145436646704,
+      "cost0": 10.276925832949406,
+      "maker_both": 6.276925832949413,
+      "maker_entry_taker_exit": -5.659291056381672
+     }
+    },
+    "exit_mix": {
+     "bailout": 401,
+     "stop": 163,
+     "time": 22
+    },
+    "counts": {
+     "participation_over_max": 72,
+     "invalid_trades": 2,
+     "unknown_signal_days": 0,
+     "both_sides_same_bar": 0
+    },
+    "data_status": {
+     "status": "COMPLETE_WITH_EXCLUSIONS",
+     "days_total": 428,
+     "days_invalid": 5,
+     "days_valid": 423,
+     "invalid_share": 0.011682242990654205,
+     "estimated_volume_share": null,
+     "policy": "research-data-integrity-v1",
+     "note": "statistics use the valid days only; they are not full-period results when days_invalid > 0"
+    }
+   },
+   "flag": "NOT_PROMISING",
+   "dsr_N5": 0.0028883237612153945,
+   "dsr_cumulative": 5.3734794391857577e-14
+  },
+  "LW5_MONTH_END_LONG": {
+   "S1": {
+    "measured": {
+     "n_days": 922,
+     "n_days_unobserved": 10,
+     "unobserved_share": 0.01072961373390558,
+     "sr_ann": 0.9122927224589029,
+     "ann_return_pct": 15.949275138553078,
+     "max_dd_pct": 15.282538880979851,
+     "t": 1.4499507091841883,
+     "beta": -0.009801927968981085,
+     "corr_mkt": -0.04751088566057324,
+     "alpha_bp_day": 4.451736587122953,
+     "alpha_t": 1.4788540978515177
+    },
+    "measured_x2": {
+     "n_days": 922,
+     "n_days_unobserved": 10,
+     "unobserved_share": 0.01072961373390558,
+     "sr_ann": 0.7838050363784949,
+     "ann_return_pct": 13.640821283263799,
+     "max_dd_pct": 17.455528502465334,
+     "t": 1.2457390488614069,
+     "beta": -0.010092913735305107,
+     "corr_mkt": -0.04914422053972366,
+     "alpha_bp_day": 3.8217199183925747,
+     "alpha_t": 1.2754497639662847
+    },
+    "volume_scaled": {
+     "n_days": 922,
+     "n_days_unobserved": 10,
+     "unobserved_share": 0.01072961373390558,
+     "sr_ann": 0.9154298570125692,
+     "ann_return_pct": 16.015088005238276,
+     "max_dd_pct": 15.17058672747651,
+     "t": 1.454936708040602,
+     "beta": -0.009791663276445133,
+     "corr_mkt": -0.047428629215946344,
+     "alpha_bp_day": 4.469681562579739,
+     "alpha_t": 1.4837927239210589
+    },
+    "assumed_public_v1": {
+     "n_days": 922,
+     "n_days_unobserved": 10,
+     "unobserved_share": 0.01072961373390558,
+     "sr_ann": -0.06477751805877874,
+     "ann_return_pct": -1.1308421395668466,
+     "max_dd_pct": 45.305836145993226,
+     "t": -0.1029540255405785,
+     "beta": -0.011838551763540251,
+     "corr_mkt": -0.05746577354045704,
+     "alpha_bp_day": -0.21069481824460698,
+     "alpha_t": -0.0701304044143302
+    },
+    "cost0": {
+     "n_days": 922,
+     "n_days_unobserved": 10,
+     "unobserved_share": 0.01072961373390558,
+     "sr_ann": 1.0388791700855813,
+     "ann_return_pct": 18.257728993842363,
+     "max_dd_pct": 13.562178612780313,
+     "t": 1.6511406397743422,
+     "beta": -0.009510942202657092,
+     "corr_mkt": -0.045859591713062156,
+     "alpha_bp_day": 5.081753255853332,
+     "alpha_t": 1.6791941507414034
+    },
+    "maker_both": {
+     "n_days": 922,
+     "n_days_unobserved": 10,
+     "unobserved_share": 0.01072961373390558,
+     "sr_ann": 1.0208011830987596,
+     "ann_return_pct": 17.92519103288791,
+     "max_dd_pct": 13.787178612780309,
+     "t": 1.622408425423761,
+     "beta": -0.009553150047878968,
+     "corr_mkt": -0.04610121063612043,
+     "alpha_bp_day": 4.991000374150392,
+     "alpha_t": 1.6505886939995784
+    },
+    "maker_entry_taker_exit": {
+     "n_days": 922,
+     "n_days_unobserved": 10,
+     "unobserved_share": 0.01072961373390558,
+     "sr_ann": 0.9690653011585145,
+     "ann_return_pct": 16.936078254956463,
+     "max_dd_pct": 14.397956380441029,
+     "t": 1.5401820995276811,
+     "beta": -0.00967340827906574,
+     "corr_mkt": -0.04690380427340225,
+     "alpha_bp_day": 4.721017501787135,
+     "alpha_t": 1.5687940653542738
+    },
+    "halves_sr_ann": [
+     1.4652401072760985,
+     -0.05662340463203159
+    ],
+    "trades": {
+     "n": 436,
+     "n_long": 436,
+     "n_short": 0,
+     "mean_gross_bp": 225.5750601405064,
+     "mean_cost_bp": 27.75789437887329,
+     "mean_net_bp": 197.81716576163305,
+     "hit_rate": 0.5068807339449541,
+     "sd_net_bp": 890.4234438543948,
+     "t_trade_naive": 4.638853250169221,
+     "breakeven_cost_multiple": 8.12651914664655,
+     "breakeven_per_side_bp": 112.7875300702532,
+     "mean_net_bp_by_row": {
+      "measured": 197.81716576163305,
+      "measured_x2": 170.05927138275987,
+      "volume_scaled": 198.63969285453103,
+      "assumed_public_v1": -6.9962823577680435,
+      "cost0": 225.5750601405064,
+      "maker_both": 221.5750601405064,
+      "maker_entry_taker_exit": 209.67727275114228
+     }
+    },
+    "exit_mix": {
+     "fixed": 436
+    },
+    "counts": {
+     "participation_over_max": 55,
+     "invalid_trades": 14,
+     "unknown_signal_days": 0,
+     "both_sides_same_bar": 0
+    },
+    "data_status": {
+     "status": "COMPLETE_WITH_EXCLUSIONS",
+     "days_total": 932,
+     "days_invalid": 10,
+     "days_valid": 922,
+     "invalid_share": 0.01072961373390558,
+     "estimated_volume_share": null,
+     "policy": "research-data-integrity-v1",
+     "note": "statistics use the valid days only; they are not full-period results when days_invalid > 0"
+    }
+   },
+   "S2": {
+    "measured": {
+     "n_days": 428,
+     "n_days_unobserved": 0,
+     "unobserved_share": 0.0,
+     "sr_ann": 0.16294112321045937,
+     "ann_return_pct": 4.050666516552168,
+     "max_dd_pct": 18.634708991214456,
+     "t": 0.1764437006950411,
+     "beta": -0.0040037105187326226,
+     "corr_mkt": -0.011150392197763209,
+     "alpha_bp_day": 1.2156007392549788,
+     "alpha_t": 0.19328158919868896
+    },
+    "measured_x2": {
+     "n_days": 428,
+     "n_days_unobserved": 0,
+     "unobserved_share": 0.0,
+     "sr_ann": 0.06073318743697742,
+     "ann_return_pct": 1.5097473417968523,
+     "max_dd_pct": 19.397889427560074,
+     "t": 0.06576601495832823,
+     "beta": -0.0033918227467541564,
+     "corr_mkt": -0.009446658330602584,
+     "alpha_bp_day": 0.503284621307621,
+     "alpha_t": 0.08002453452942769
+    },
+    "volume_scaled": {
+     "n_days": 428,
+     "n_days_unobserved": 0,
+     "unobserved_share": 0.0,
+     "sr_ann": 0.15717158347813248,
+     "ann_return_pct": 3.9114951229574575,
+     "max_dd_pct": 18.725384067231005,
+     "t": 0.1701960517183984,
+     "beta": -0.0039829072835572375,
+     "corr_mkt": -0.011080380922663384,
+     "alpha_bp_day": 1.176921703549698,
+     "alpha_t": 0.18692775316314028
+    },
+    "assumed_public_v1": {
+     "n_days": 428,
+     "n_days_unobserved": 0,
+     "unobserved_share": 0.0,
+     "sr_ann": -0.6939793918327335,
+     "ann_return_pct": -17.89079364819705,
+     "max_dd_pct": 29.702489408119746,
+     "t": -0.7514879588923895,
+     "beta": 0.0011506307902618379,
+     "corr_mkt": 0.003090126207177937,
+     "alpha_bp_day": -4.932001640251194,
+     "alpha_t": -0.7561545503938837
+    },
+    "cost0": {
+     "n_days": 428,
+     "n_days_unobserved": 0,
+     "unobserved_share": 0.0,
+     "sr_ann": 0.26503199906891906,
+     "ann_return_pct": 6.591585691307477,
+     "max_dd_pct": 17.871528554868835,
+     "t": 0.28699462601545994,
+     "beta": -0.004615598290711074,
+     "corr_mkt": -0.012848714301358094,
+     "alpha_bp_day": 1.927916857202334,
+     "alpha_t": 0.3064085496495372
+    },
+    "maker_both": {
+     "n_days": 428,
+     "n_days_unobserved": 0,
+     "unobserved_share": 0.0,
+     "sr_ann": 0.25066704710070303,
+     "ann_return_pct": 6.233408121214021,
+     "max_dd_pct": 17.976528554868835,
+     "t": 0.2714392816331533,
+     "beta": -0.004529020868566352,
+     "corr_mkt": -0.012609540558067374,
+     "alpha_bp_day": 1.8274975364732764,
+     "alpha_t": 0.29049009507252077
+    },
+    "maker_entry_taker_exit": {
+     "n_days": 428,
+     "n_days_unobserved": 0,
+     "unobserved_share": 0.0,
+     "sr_ann": 0.20705958987692558,
+     "ann_return_pct": 5.146764694897601,
+     "max_dd_pct": 18.258506276170987,
+     "t": 0.22421816900754638,
+     "beta": -0.004310326676754386,
+     "corr_mkt": -0.01200589335000985,
+     "alpha_bp_day": 1.5240063191792599,
+     "alpha_t": 0.24235245474890005
+    },
+    "halves_sr_ann": [
+     -0.11010092367324545,
+     0.8251007174422866
+    ],
+    "trades": {
+     "n": 210,
+     "n_long": 210,
+     "n_short": 0,
+     "mean_gross_bp": 73.6124899120574,
+     "mean_cost_bp": 28.37608367371881,
+     "mean_net_bp": 45.2364062383386,
+     "hit_rate": 0.4666666666666667,
+     "sd_net_bp": 1382.5947104374586,
+     "t_trade_naive": 0.4741359130731984,
+     "breakeven_cost_multiple": 2.5941736977691314,
+     "breakeven_per_side_bp": 36.8062449560287,
+     "mean_net_bp_by_row": {
+      "measured": 45.2364062383386,
+      "measured_x2": 16.860322564619757,
+      "volume_scaled": 43.68218950099916,
+      "assumed_public_v1": -199.79803474046543,
+      "cost0": 73.6124899120574,
+      "maker_both": 69.61248991205741,
+      "maker_entry_taker_exit": 57.477241732972516
+     }
+    },
+    "exit_mix": {
+     "fixed": 210
+    },
+    "counts": {
+     "participation_over_max": 32,
+     "invalid_trades": 0,
+     "unknown_signal_days": 0,
+     "both_sides_same_bar": 0
+    },
+    "data_status": {
+     "status": "COMPLETE",
+     "days_total": 428,
+     "days_invalid": 0,
+     "days_valid": 428,
+     "invalid_share": 0.0,
+     "estimated_volume_share": null,
+     "policy": "research-data-integrity-v1",
+     "note": "statistics use the valid days only; they are not full-period results when days_invalid > 0"
+    }
+   },
+   "flag": "NOT_PROMISING",
+   "dsr_N5": 0.20504100577895046,
+   "dsr_cumulative": 4.51960691094655e-12
+  }
+ },
+ "segments": {
+  "S1": {
+   "n_days": 991,
+   "first_entry_day": 59,
+   "missing_15m_bars": 3360,
+   "days_with_any_missing_bar": 5
+  },
+  "S2": {
+   "n_days": 489,
+   "first_entry_day": 61,
+   "missing_15m_bars": 0,
+   "days_with_any_missing_bar": 0
+  }
+ },
+ "null_max_sr_ann": {
+  "N=5": 0.7463303390652407,
+  "N=12296 cumulative": 2.4474627216350435
+ },
+ "multiple_testing": {
+  "n_trials_here": 5,
+  "prior_trials": 12291,
+  "cumulative": 12296
+ }
+}
