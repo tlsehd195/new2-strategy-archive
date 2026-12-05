@@ -1,0 +1,207 @@
+{
+ "version": "forward-nearmiss-v1",
+ "asof": "2026-12-05",
+ "read": [
+  "2026-05-01",
+  "2026-11-30"
+ ],
+ "forward_from": "2026-11-23",
+ "forward_days": 7,
+ "prereg_commit": "2026-11-20T12:16:22+00:00",
+ "prereg_sha256": "9e8298dd4b3b0d4981945f763f487e5af730115bafcc4fb54e42388d6dc8d318",
+ "script_sha256": "afc361d992df4b2583a2ff9c0645ab5209af46f3e11b97a783f30a9dea76da90",
+ "addendum_sha256": "fc51fe497a866c2005cf38747980c5260d12e88fad323d35c2d582c590d43308",
+ "engine_version": "newsrc-engine-v2",
+ "cost_evidence": "ESTIMATED_MODEL: calibrated / assumed cost model (ADR 0041 / ADR 0039), not real fills; impact volume observed or estimated as counted in volume_provenance",
+ "flags": {
+  "missing_return_days": 0,
+  "impact_bar_fallback": 0,
+  "funding_invalid_name_days": 3,
+  "impact_volume_missing": 0,
+  "invalid_days": {
+   "U50:CL1_CLOSE_LOCATION": 1,
+   "U50:FIP1_FROGPAN": 2,
+   "U50:AF1_AGGFUND_TIMING": 0
+  }
+ },
+ "data_issues": {
+  "U50:CL1_CLOSE_LOCATION": {
+   "counts": {
+    "FUNDING_SCHEDULE_UNKNOWN": 1
+   },
+   "events_total": 1,
+   "events": [
+    {
+     "kind": "FUNDING_SCHEDULE_UNKNOWN",
+     "symbol": "INITUSDT",
+     "day": "2026-11-27",
+     "series": "U50:CL1_CLOSE_LOCATION"
+    }
+   ],
+   "events_truncated": false
+  },
+  "U50:FIP1_FROGPAN": {
+   "counts": {
+    "FUNDING_SCHEDULE_UNKNOWN": 2
+   },
+   "events_total": 2,
+   "events": [
+    {
+     "kind": "FUNDING_SCHEDULE_UNKNOWN",
+     "symbol": "IRYSUSDT",
+     "day": "2026-11-24",
+     "series": "U50:FIP1_FROGPAN"
+    },
+    {
+     "kind": "FUNDING_SCHEDULE_UNKNOWN",
+     "symbol": "SKHYUSDT",
+     "day": "2026-11-29",
+     "series": "U50:FIP1_FROGPAN"
+    }
+   ],
+   "events_truncated": false
+  },
+  "U50:AF1_AGGFUND_TIMING": {
+   "counts": {},
+   "events_total": 0,
+   "events": [],
+   "events_truncated": false
+  }
+ },
+ "volume_provenance": {
+  "U50:CL1_CLOSE_LOCATION": {
+   "legs": 20,
+   "OBSERVED_BAR2345": 20,
+   "ESTIMATED_DAILY_96": 0,
+   "ESTIMATED_MEAN30_96": 0,
+   "MISSING": 0,
+   "observed_share": 1.0,
+   "estimated_share": 0.0,
+   "missing_share": 0.0,
+   "note": "the volume feeds an estimated cost model; estimated volume is never fill evidence"
+  },
+  "U50:FIP1_FROGPAN": {
+   "legs": 20,
+   "OBSERVED_BAR2345": 20,
+   "ESTIMATED_DAILY_96": 0,
+   "ESTIMATED_MEAN30_96": 0,
+   "MISSING": 0,
+   "observed_share": 1.0,
+   "estimated_share": 0.0,
+   "missing_share": 0.0,
+   "note": "the volume feeds an estimated cost model; estimated volume is never fill evidence"
+  },
+  "U50:AF1_AGGFUND_TIMING": {
+   "legs": 0,
+   "OBSERVED_BAR2345": 0,
+   "ESTIMATED_DAILY_96": 0,
+   "ESTIMATED_MEAN30_96": 0,
+   "MISSING": 0,
+   "observed_share": null,
+   "estimated_share": null,
+   "missing_share": null,
+   "note": "the volume feeds an estimated cost model; estimated volume is never fill evidence"
+  }
+ },
+ "panel_issues": {
+  "counts": {},
+  "events_total": 0,
+  "events": [],
+  "events_truncated": false
+ },
+ "forward_from_ms": 1795392000000,
+ "stage": "OBSERVING",
+ "alpha_family": 0.0213,
+ "holm_reject": {
+  "U50:CL1_CLOSE_LOCATION": false,
+  "U50:FIP1_FROGPAN": false,
+  "U50:AF1_AGGFUND_TIMING": false
+ },
+ "tests": {
+  "U50:CL1_CLOSE_LOCATION": {
+   "days": 7,
+   "days_valid": 6,
+   "sr_ann": 1.313500627417148,
+   "sr_cost0": 1.479897163187997,
+   "sr_cost_x2": 1.1395475391311691,
+   "cum_return_pct": 0.8150133337407918,
+   "nw_t": 0.5017393537672447,
+   "p_one_sided": 1.0,
+   "halves_sr": [
+    4.593729847294191,
+    -4.045334361167801
+   ],
+   "data": {
+    "status": "INVALID_DATA",
+    "days_total": 7,
+    "days_invalid": 1,
+    "days_valid": 6,
+    "invalid_share": 0.14285714285714285,
+    "estimated_volume_share": 0.0,
+    "policy": "research-data-integrity-v1",
+    "note": "statistics use the valid days only; they are not full-period results when days_invalid > 0"
+   },
+   "verdict": "OBSERVING",
+   "status": "INVALID_DATA"
+  },
+  "U50:FIP1_FROGPAN": {
+   "days": 7,
+   "days_valid": 5,
+   "sr_ann": -3.875121455463522,
+   "sr_cost0": -3.7837661752181497,
+   "sr_cost_x2": -3.96510498687911,
+   "cum_return_pct": -4.368501682662947,
+   "nw_t": -2.050730424277831,
+   "p_one_sided": 1.0,
+   "halves_sr": [
+    -3.8619031085552344,
+    -3.2439657621012525
+   ],
+   "data": {
+    "status": "INVALID_DATA",
+    "days_total": 7,
+    "days_invalid": 2,
+    "days_valid": 5,
+    "invalid_share": 0.2857142857142857,
+    "estimated_volume_share": 0.0,
+    "policy": "research-data-integrity-v1",
+    "note": "statistics use the valid days only; they are not full-period results when days_invalid > 0"
+   },
+   "verdict": "OBSERVING",
+   "status": "INVALID_DATA"
+  },
+  "U50:AF1_AGGFUND_TIMING": {
+   "days": 7,
+   "days_valid": 7,
+   "sr_ann": NaN,
+   "sr_cost0": NaN,
+   "sr_cost_x2": NaN,
+   "cum_return_pct": 0.0,
+   "nw_t": NaN,
+   "p_one_sided": 1.0,
+   "halves_sr": [
+    NaN,
+    NaN
+   ],
+   "data": {
+    "status": "COMPLETE",
+    "days_total": 7,
+    "days_invalid": 0,
+    "days_valid": 7,
+    "invalid_share": 0.0,
+    "estimated_volume_share": null,
+    "policy": "research-data-integrity-v1",
+    "note": "statistics use the valid days only; they are not full-period results when days_invalid > 0"
+   },
+   "verdict": "OBSERVING",
+   "status": "INSUFFICIENT_DATA"
+  }
+ },
+ "data_policy": {
+  "version": "research-data-integrity-v1",
+  "max_invalid_day_share": 0.02,
+  "max_estimated_volume_share": 0.1,
+  "forward_pass_requires_zero_invalid_days": true,
+  "funding_tolerance_ms": 60000
+ }
+}
