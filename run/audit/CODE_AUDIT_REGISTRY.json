@@ -4656,6 +4656,19 @@
    "tests": []
   },
   {
+   "added_after_baseline": true,
+   "kind": "test",
+   "lines": 120,
+   "note": "test file, runs green on 3.x",
+   "path": "run/test_williams_lw.py",
+   "prior_status": null,
+   "review_by": "thread author (ADR 0117, 2026-12-05; author claim, not independent)",
+   "reviewed_sha256": "b380a0bd0b07508175cc26d74188b27cf4b8583df1ae386fba248993a472745e",
+   "sha256": "b380a0bd0b07508175cc26d74188b27cf4b8583df1ae386fba248993a472745e",
+   "status": "TESTED",
+   "tests": []
+  },
+  {
    "added_after_baseline": false,
    "kind": "test",
    "lines": 79,
@@ -4754,6 +4767,21 @@
    "status": "PARTIALLY_REVIEWED",
    "tests": [
     "run/test_wide_universe.py"
+   ]
+  },
+  {
+   "added_after_baseline": true,
+   "kind": "source",
+   "lines": 412,
+   "note": "every line written and read by the author; trade paths exercised by test_williams_lw",
+   "path": "run/williams_lw_dev.py",
+   "prior_status": null,
+   "review_by": "thread author (ADR 0117, 2026-12-05; author claim, not independent)",
+   "reviewed_sha256": "76fdfb85a7e1faa7a91ecd08e2e936d7bae39bdd6b90a0627dfa295e92ce6db8",
+   "sha256": "76fdfb85a7e1faa7a91ecd08e2e936d7bae39bdd6b90a0627dfa295e92ce6db8",
+   "status": "TESTED",
+   "tests": [
+    "run/test_williams_lw.py"
    ]
   },
   {
