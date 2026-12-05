@@ -35,7 +35,9 @@
   "one_position_per_symbol": "no new entry on a symbol while it is held",
   "size": "5% of capital per trade, at most 20 open (15 symbols, so never binding)",
   "cost_and_funding": "fast_short_dev cost rows (measured = decides; volume_scaled, measured_x2, cost0, maker rows reported), taker on both sides; real funding settlements inside the hold",
-  "data_integrity": "ADR 0116: a trade with a missing 15m bar inside its hold, or a funding gap longer than the declared interval inside its hold, is not dropped as zero: its entry..exit days are NaN (unobserved) and counted; > 2% unobserved days -> INVALID_DATA"
+  "data_integrity": "ADR 0116: a trade with a missing 15m bar inside its hold, or a funding gap longer than the declared interval inside its hold, is not dropped as zero: its entry..exit days are NaN (unobserved) and counted; > 2% unobserved days -> INVALID_DATA",
+  "one_entry_per_symbol_per_day": "clarification added before any result (second commit): after a trade entered on day D the symbol takes no new entry on day D, even if stopped out the same day",
+  "funding_timing": "a settlement exactly at the exit open is not paid (fast_short_dev convention); settlements strictly after the entry fill are paid"
  },
  "trials": {
   "LW1_VBO_LONG_K05": "long only. Level = O_D + 0.5 x (H_{D-1} - L_{D-1}). Exit at the open of D+1. No stop.",
